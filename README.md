@@ -28,3 +28,7 @@ npm run build   # dist/ に出力
 main に push すると GitHub Actions で GitHub Pages に公開される（リポジトリ設定 Pages の Source を「GitHub Actions」にしておく）。
 
 計画と仕様は [PLAN.md](PLAN.md)。
+
+## ライセンス
+
+MIT License（[LICENSE](LICENSE)）。自由に使ってかまいません。
